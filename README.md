@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://huggingface.co/himanshunakrani9/TinyMathReason-1B-grpo"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-yellow.svg" alt="Hugging Face Model"/></a>
   <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache 2.0"/></a>
   <img src="https://img.shields.io/badge/Parameters-1.12B-green.svg" alt="Parameters"/>
   <img src="https://img.shields.io/badge/Architecture-Llama--style-purple.svg" alt="Architecture"/>
